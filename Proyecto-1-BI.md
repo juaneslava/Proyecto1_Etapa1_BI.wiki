@@ -1,4 +1,4 @@
-# Inteligencia de Negocios - Grupo XX
+# Inteligencia de Negocios - Grupo 18
 
 ## Proyecto 1
 
