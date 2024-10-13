@@ -15,5 +15,4 @@
 
 * [Documento](https://github.com/juaneslava/Proyecto1_Etapa1_BI/blob/main/Etapa%202/Proyecto1_Etapa2.pdf)
 * [Video de Resultados](https://youtu.be/VSuRrUtwqZk)
-* [Conjunto de datos entendimiento y preparación]()
-* [Código Fuente]()
+* [Código Fuente](https://github.com/juaneslava/Proyecto1_Etapa1_BI/tree/main/Etapa%202)
